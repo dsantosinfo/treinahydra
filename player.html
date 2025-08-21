@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistindo Treinamento</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="https://hydra.asafsolucoes.com.br/Assets/img/pwa/windows11/SmallTile.scale-150.png">
+    <link rel="apple-touch-icon" href="https://hydra.asafsolucoes.com.br/Assets/img/pwa/windows11/SmallTile.scale-150.png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-section nav-left">
+                <a href="index.html" class="nav-logo">
+                    <img src="https://hydra.asafsolucoes.com.br/Assets/img/pwa/windows11/SmallTile.scale-150.png" alt="Logo" class="logo-image" />
+                    <h2 class="logo-text">TreinaHydra</h2>
+                </a>
+            </div>
+             <div class="nav-section nav-right">
+                <a href="index.html" class="back-to-home-btn"><i class="uil uil-apps"></i> Voltar para a Galeria</a>
+                <img src="images/user.jpg" alt="User Image" class="user-image" />
+            </div>
+        </nav>
+    </header>
+    
+    <main class="player-page-layout">
+        <div class="video-area">
+            <div class="video-player-container">
+                <video id="main-video" controls autoplay>
+                    <source src="" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+            </div>
+            <h1 id="video-title"></h1>
+            <p id="video-description"></p>
+            <div class="related-cadastros">
+                <h4>Cadastros Relacionados:</h4>
+                <div id="cadastros-tags"></div>
+            </div>
+        </div>
+
+        <div class="playlist-area">
+            <h4>Próximos vídeos</h4>
+            <div id="playlist-container"></div>
+        </div>
+    </main>
+
+    <script src="js/videos.js"></script>
+    <script src="js/script_player.js"></script>
+</body>
+</html>
